@@ -87,7 +87,9 @@ publication_category:
   # books:
   #   title: 'Books'
   manuscripts:
-    title: 'Journal Articles'
+    title: 'Publsihed Articles'
+  accepteds:
+    title: 'Accepted for Publishing'
   preprints:
     title: 'Preprints'
   # conferences:
