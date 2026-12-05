@@ -1,5 +1,5 @@
 ---
-title: "Topological 5d $$\mathcal {N} = 2$$ Gauge Theory: Novel Floer Homologies, their Dualities, and an $$A_\infty$$-category of Three-Manifolds"
+title: "Topological 5d N=2 Gauge Theory: Novel Floer Homologies, their Dualities, and an A-infinity-category of Three-Manifolds"
 collection: talks
 type: "Poster"
 permalink: /talks/2024-10-03-poster-ips
