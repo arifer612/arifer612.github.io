@@ -30,7 +30,7 @@ var addressPoints = [
     149.1012676
   ],
   [
-    "Supergroup Gauged Linear Sigma Models and their Physical Mathematics<br />Fields & Strings 2026 @ Steklov Institute of Mathematics; Moscow, Russia",
+    "Supergroup GLSM and a Super-Grassmannian Homological Projective Duality<br />Fields & Strings 2026 @ Steklov Institute of Mathematics; Moscow, Russia",
     55.625578,
     37.6063916
   ],
